@@ -103,3 +103,14 @@ sqlite> .open filename.db
 ### .tables
 
 To get a list of the tables inside the database you can run `.tables`.
+
+```bash
+sqlite3> .tables
+DimCurrency              DimProduct               FactCurrencyRate
+DimCustomer              DimProductCategory       FactInternetSales
+DimDate                  DimProductSubcategory    FactInternetSalesReason
+DimDepartmentGroup       DimPromotion             FactResellerSales
+DimEmployee              DimReseller              FactSurveyResponse
+DimGeography             DimSalesReason
+DimOrganization          DimSalesTerritory
+```
