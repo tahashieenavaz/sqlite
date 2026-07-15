@@ -1,5 +1,9 @@
 # SQLite Notes
 
+You can download the accompanying database to test the commands. Go ahead and try them yourself. 
+
+Download: https://github.com/LinkedInLearning/practice-it-sql-joins-3085459/blob/main/AdventureWorks.db
+
 ### Opening the interactive shell
 
 In order to be able to interact with your databases via SQLite commands first you need to open the SQLite shell. After the installation just use following command in the shell of your computer to open the playground:
@@ -95,3 +99,7 @@ Since SQLite is a file-based database you need to `.open` your database (e.g. fi
 ```bash
 sqlite> .open filename.db
 ```
+
+### .tables
+
+To get a list of the tables inside the database you can run `.tables`.
