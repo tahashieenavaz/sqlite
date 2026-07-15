@@ -105,7 +105,7 @@ sqlite> .open filename.db
 To get a list of the tables inside the database you can run `.tables`.
 
 ```bash
-sqlite3> .tables
+sqlite> .tables
 DimCurrency              DimProduct               FactCurrencyRate
 DimCustomer              DimProductCategory       FactInternetSales
 DimDate                  DimProductSubcategory    FactInternetSalesReason
@@ -113,4 +113,17 @@ DimDepartmentGroup       DimPromotion             FactResellerSales
 DimEmployee              DimReseller              FactSurveyResponse
 DimGeography             DimSalesReason
 DimOrganization          DimSalesTerritory
+```
+
+### .schema <table_name> 
+
+This command helps us to get the `CREATE` command for our table. 
+
+```bash
+sqlite> .schema DimCurrency
+CREATE TABLE DimCurrency(
+	CurrencyKey int IDENTITY(1,1) NOT NULL PRIMARY KEY,
+	CurrencyAlternateKey nchar(3) NOT NULL,
+	CurrencyName nvarchar(50) NOT NULL
+);
 ```
